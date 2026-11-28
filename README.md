@@ -225,10 +225,10 @@ Windows/GPU box). On startup it prints a **Local** and a **Network** URL plus an
 **auth token**:
 
 ```
-  → Local:   http://127.0.0.1:8000/?token=ZFuxnd-voYCN0ZH5hTnyMA
-  → Network: http://192.168.1.99:8000/?token=ZFuxnd-voYCN0ZH5hTnyMA
+  → Local:   http://127.0.0.1:8000/?token=<token>
+  → Network: http://192.168.1.99:8000/?token=<token>
 
-  Auth token: ZFuxnd-voYCN0ZH5hTnyMA
+  Auth token: <token>
 ```
 
 Open the **Network** URL on your other device — the token is embedded, so it
